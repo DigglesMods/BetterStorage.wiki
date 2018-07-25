@@ -21,7 +21,9 @@ If activated the top shelf is used.
 * suggested mod value: true
 * range of values: true, false
 
-## Deutsch (Lagerverbesserung)
+# Lagerverbesserung
+
+## Deutsch
 Hier kann man mit dieser Mod differenziert auswählen, welche Items man im Lager lagern möchte.
 * "Mineralien lagern" wird zu "Steine einlagern", "Kohle einlagern", "Eisen einlagern", "Gold einlagern", "Kristall einlagern".
 * "Pilze einlagern" wird zu "Pilzhüte einlagern" und "Pilzstämme einlagern".
