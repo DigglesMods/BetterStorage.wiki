@@ -1,6 +1,27 @@
-# Lagerverbesserung/BetterStorage
+# BetterStorage
 
-## Deutsch
+## English
+* you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
+* you can store: Weapons, Tools (also Pannier), Potions and in campaign Rings
+* more storage (9 per storage slot, previously 3; and top shelf) - customizable
+
+### Settings
+
+#### ITEMS_PER_SLOT
+Set the count of items per storage slot.
+* type: int
+* standard game value: 3 
+* suggested mod value: 9 
+* range of values: 1-20
+
+#### ADD_STORE_ROW
+If activated the top shelf is used.
+* type: bool
+* standard game value: false
+* suggested mod value: true
+* range of values: true, false
+
+## Deutsch (Lagerverbesserung)
 Hier kann man mit dieser Mod differenziert auswählen, welche Items man im Lager lagern möchte.
 * "Mineralien lagern" wird zu "Steine einlagern", "Kohle einlagern", "Eisen einlagern", "Gold einlagern", "Kristall einlagern".
 * "Pilze einlagern" wird zu "Pilzhüte einlagern" und "Pilzstämme einlagern".
@@ -31,24 +52,3 @@ Man kann einstellen, ob die obere Regalreihe hinzugefügt werden soll.
 * Standard-Spiel-Wert: false (entspricht: Nein)
 * vorgeschlagener Mod-Wert: true (entspricht: Ja)
 * Wertebereich: true, false
-
-## English
-* you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
-* you can store: Weapons, Tools (also Pannier), Potions and in campaign Rings
-* more storage (9 per storage slot, previously 3; and top shelf) - customizable
-
-### Settings
-
-#### ITEMS_PER_SLOT
-Set the count of items per storage slot.
-* type: int
-* standard game value: 3 
-* suggested mod value: 9 
-* range of values: 1-20
-
-#### ADD_STORE_ROW
-If activated the top shelf is used.
-* type: bool
-* standard game value: false
-* suggested mod value: true
-* range of values: true, false
